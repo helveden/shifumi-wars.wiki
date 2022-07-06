@@ -12,4 +12,7 @@ Quand tous les joueurs ont choisis et validé durant le temps imparti, on résou
 Résultat : Winner, Looser ou draw puis on passe au round suivant en revenant au process de création de round ou si c'était le dernier round,on passe au process de résolution de fin de partie.
 
 ## 3. Podium fin de partie
-## 4. Retour à la page d'acceuil, fermeture de la popin de la game.
+Classement de la fin de partie des joueurs
+
+## 4. Bouton de fin
+Les joueurs peuvent écrire un ptit mot et cliquer le bouton de fermeture de la popin de la game.
